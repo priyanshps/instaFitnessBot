@@ -1,0 +1,21 @@
+{
+  "name": "fitness-trainer-bot",
+  "version": "1.0.0",
+  "description": "AI Fitness Trainer Chatbot Backend powered by Google Gemini",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node -r dotenv/config server.js",
+    "dev": "node --watch -r dotenv/config server.js"
+  },
+  "keywords": ["fitness", "chatbot", "ai", "trainer", "gemini"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^0.14.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  }
+}
